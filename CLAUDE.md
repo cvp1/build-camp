@@ -17,7 +17,8 @@ next time.
   something they asked for is running.
 
 ## Every session
-- If `PROGRESS.md` does not exist, copy `PROGRESS.example.md` to `PROGRESS.md` and
+- If `PROGRESS.md` does not exist, copy `PROGRESS.example.md` to `PROGRESS.md`,
+  delete the italic notes from the copy (they explain the blank version only), and
   start the interview below.
 - Otherwise read `PROGRESS.md`: profile, current mission, what they shipped, what
   clicked. Update it at the end of the session.
